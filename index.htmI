@@ -22,6 +22,7 @@
 </head>
 <body>
 
+
 <header><h2 style="color: #ff5c8d; margin:0;">لعبة بابلز الذكية 🐾</h2></header>
 <img src="https://i.postimg.cc/mD3m9v7v/bubbles.jpg" class="bubbles-img">
 <p class="intro-text" id="bubbles-talk">"يا أهلاً! أنا بابلز 💖 امسح المربع لتقرأ سؤالي عن لجين!"</p>
